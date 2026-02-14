@@ -1,5 +1,6 @@
 > [!CAUTION]
 > このルールは廃止され、Toolに統一されました。  
+> https://github.com/onjmin/elves-shoemaker/compare/70e69ef2b031...ed5d5d857cab  
 > またEffectに戻ることがないようWiki自体は残します。
 
 ### 概要
